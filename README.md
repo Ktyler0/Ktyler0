@@ -1,5 +1,7 @@
 # Kenique Tyler Facey
 
+**Information and Cyber Security student | Working towards ethical hacking or security analysis | Learning Python**
+
 Hi, I'm Tyler. I'm a first year Information and Cyber Security student at Teesside University London. I want to work in ethical hacking or as a cyber security analyst, but I'm still working out which of the two suits me best. I'm new to GitHub, so this is where I'll keep my work and show how I'm improving.
 
 ## What I can do right now
@@ -8,6 +10,10 @@ Hi, I'm Tyler. I'm a first year Information and Cyber Security student at Teessi
 - **Project management:** planning with Microsoft Project, from the IT project management unit in my BTEC Level 3 IT
 - **Documentation and presenting:** writing up work properly and presenting it to a group
 - **Also covered at BTEC level:** XML and cloud computing
+
+## Education
+- Information and Cyber Security, Teesside University London (2026 to present)
+- BTEC Level 3 IT, including IT project management and programming
 
 ## What I'm learning at uni this term
 My System Design module is the main one. So far we've covered the software development lifecycle, how to write requirements (functional and non-functional), and how to prioritise them using MoSCoW and user stories. UML diagrams come next, then databases and SQL later in the term. The module also covers data protection law (GDPR) and the BCS code of conduct, which I'll be applying in my own project work.
