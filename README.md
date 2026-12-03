@@ -28,8 +28,8 @@ The security side keeps coming up in the examples we look at. Things like two-fa
 I picked these because ethical hackers and security analysts both rely on scripting, an understanding of how networks work, and being comfortable on the command line.
 
 ## Connections
-I'm only just starting to build my network. I'm following classmates and lecturers first, then people and projects in security that I can learn from. I'd like to get to know people already working in the industry.
+I'm only just starting to build my network. On GitHub I follow OWASP, the Python organisation and the UK National Cyber Security Centre so I can see what they publish and learn from it. Next I want to follow my classmates and lecturers, and join a beginner-friendly security community. I'd like to get to know people already working in the industry.
 
 ## Next on this profile
-- A repository for my own Python practice
+- Add my own scripts to my Python practice repository, [python-practice](https://github.com/Ktyler0/python-practice)
 - More notes on what I learn as the course goes on
