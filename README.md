@@ -15,11 +15,6 @@ Hi, I'm Tyler. I'm a first year Information and Cyber Security student at Teessi
 - Information and Cyber Security, Teesside University London (2026 to present)
 - BTEC Level 3 IT, including IT project management and programming
 
-## What I'm learning at uni this term
-My System Design module is the main one. So far we've covered the software development lifecycle, how to write functional and non-functional requirements, and how to prioritise them using MoSCoW and user stories. We've also worked on UML diagrams (use case, sequence and class diagrams), entity relationship diagrams and normalisation, and I've started SQL in SQL Server Management Studio, including creating a database and a table. The module also covers data protection law (GDPR) and the BCS code of conduct, which I'll be applying in my own project work.
-
-The security side keeps coming up in the examples we look at. Things like two-factor authentication, audit trails and encrypted data all show up as requirements, which tells me how much security has to be planned in from the start and not added at the end.
-
 ## Where I want to improve
 - Python, so I can write my own scripts for security tasks
 - Networking basics
@@ -31,5 +26,5 @@ I picked these because ethical hackers and security analysts both rely on script
 I'm only just starting to build my network. On GitHub I follow OWASP, the Python organisation and the UK National Cyber Security Centre so I can see what they publish and learn from it. Next I want to follow my classmates and lecturers, and join a beginner-friendly security community. I'd like to get to know people already working in the industry.
 
 ## Next on this profile
-- Add my own scripts to my Python practice repository, [python-practice](https://github.com/Ktyler0/python-practice)
+- Upload examples of my database and programming work from college
 - More notes on what I learn as the course goes on
