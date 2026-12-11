@@ -52,9 +52,10 @@ More in my [college-work](https://github.com/Ktyler0/college-work) repository.
 - Worked in a **Kali Linux** lab environment and used **Wireshark** to capture and inspect network traffic.
 - The course covers network hacking, gaining access, post-exploitation and website hacking, always on systems you own or have permission to test.
 
-**TryHackMe**
+**TryHackMe** · [![TryHackMe profile](https://img.shields.io/badge/TryHackMe-KTF00-212C42?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/KTF00)
 
 - I've used TryHackMe for hands-on, browser-based security labs and I'm getting back into it alongside my degree.
+- Profile: [tryhackme.com/p/KTF00](https://tryhackme.com/p/KTF00)
 
 ---
 
@@ -100,6 +101,6 @@ I follow **OWASP**, the **UK National Cyber Security Centre** and the **Python**
 
 ## 🔜 Next on this profile
 
-- Add my TryHackMe progress
+- Add write-ups of TryHackMe rooms I complete
 - Add Python scripts as I write them
 - Notes on what I learn through my degree and Fantasy Wings
