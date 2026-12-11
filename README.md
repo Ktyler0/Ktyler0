@@ -96,11 +96,3 @@ Since **October 2026** I've attended Fantasy Wings, an aviation career programme
 ## 🤝 Network
 
 I follow **OWASP**, the **UK National Cyber Security Centre** and the **Python** organisation to keep up with security guidance and the tools I'm learning. Next I want to connect with classmates and lecturers, join the OWASP London chapter, and meet people working in both security and aviation.
-
----
-
-## 🔜 Next on this profile
-
-- Add write-ups of TryHackMe rooms I complete
-- Add Python scripts as I write them
-- Notes on what I learn through my degree and Fantasy Wings
